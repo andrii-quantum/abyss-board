@@ -10,7 +10,7 @@ export default defineConfig({
     },
   },
   server: {
-    port: 8084,        // your preferred port
+    port: 8080,        // your preferred port
     strictPort: true,  // optional: fail if the port is taken instead of trying the next one
   },
 });
