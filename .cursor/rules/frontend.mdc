@@ -1,0 +1,15 @@
+---
+description: Frontend implementation rules
+globs: ["**/*.tsx", "**/*.ts"]
+---
+
+Frontend rules:
+
+- Use React/Next.js best practices.
+- Prefer server components where appropriate if using Next.js App Router.
+- Use client components only when interactivity is needed.
+- Keep forms accessible and validated.
+- Use optimistic UI carefully.
+- Avoid unnecessary re-renders.
+- Memoize only when there is a measurable reason.
+- Separate presentational components from data-heavy containers when useful.

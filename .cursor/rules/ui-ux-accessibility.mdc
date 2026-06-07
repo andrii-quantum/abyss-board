@@ -1,0 +1,15 @@
+---
+description: UI, UX, and accessibility standards
+globs: ["**/*.tsx", "**/*.css", "**/*.scss"]
+---
+
+UI/UX rules:
+
+- Build a clean Trello-like experience, not a pixel-perfect copy.
+- Use consistent spacing, typography, and interaction states.
+- Every interactive element must be keyboard accessible.
+- Use semantic HTML.
+- Add aria attributes only when needed.
+- Support loading, empty, and error states.
+- Modals must trap focus and close with Escape.
+- Drag and drop should have a usable fallback where practical.

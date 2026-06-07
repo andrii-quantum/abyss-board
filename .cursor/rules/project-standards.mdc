@@ -1,0 +1,18 @@
+---
+description: Global coding standards
+alwaysApply: true
+---
+
+Follow these standards:
+
+- Use TypeScript strictly.
+- Prefer explicit types for public APIs.
+- Avoid `any` unless absolutely necessary.
+- Keep components small and focused.
+- Use meaningful names.
+- Avoid duplicated logic.
+- Extract reusable logic into hooks/utilities.
+- Handle loading, empty, error, and success states.
+- Never ignore errors silently.
+- Write production-ready code.
+- Do not over-engineer early features.

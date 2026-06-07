@@ -1,0 +1,25 @@
+---
+description: Trello clone product context
+alwaysApply: true
+---
+
+This project is a Trello clone.
+
+Core features:
+- User authentication
+- Workspaces
+- Boards
+- Lists/columns
+- Cards/tasks
+- Drag and drop cards between lists
+- Card details modal
+- Labels
+- Due dates
+- Comments
+- Members
+- Activity log
+- Search/filter
+- Responsive UI
+
+Build the app incrementally.
+Prefer simple, scalable solutions over unnecessary complexity.

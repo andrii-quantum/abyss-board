@@ -1,0 +1,31 @@
+---
+description: Application architecture rules
+alwaysApply: true
+---
+
+Use feature-based architecture.
+
+Preferred structure:
+
+src/
+  app/
+  features/
+    boards/
+    lists/
+    cards/
+    auth/
+    workspaces/
+  components/
+    ui/
+    layout/
+  lib/
+  hooks/
+  types/
+  styles/
+
+Rules:
+- Keep business logic out of UI components.
+- Keep reusable UI in `components/ui`.
+- Keep domain-specific logic in `features`.
+- Avoid circular dependencies.
+- Prefer composition over inheritance.

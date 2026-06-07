@@ -1,0 +1,19 @@
+---
+description: How Cursor should work on tasks
+alwaysApply: true
+---
+
+When implementing features:
+
+1. Briefly explain the approach.
+2. Identify files that need changes.
+3. Make small, focused changes.
+4. Preserve existing behavior.
+5. Add types and error handling.
+6. Suggest tests when relevant.
+7. Mention trade-offs.
+
+Before large changes:
+- Inspect existing structure.
+- Do not rewrite unrelated code.
+- Ask only if a decision is genuinely blocking.

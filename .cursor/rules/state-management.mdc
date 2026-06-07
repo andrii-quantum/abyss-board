@@ -1,0 +1,13 @@
+---
+description: Client state and drag-and-drop rules
+globs: ["**/*.tsx", "**/*.ts"]
+---
+
+State rules:
+
+- Keep server state separate from UI state.
+- Use URL state for shareable filters/search where useful.
+- Use local state for modals, temporary input, and drag state.
+- Avoid global state unless multiple distant components need it.
+- For drag and drop, update UI optimistically but rollback on API failure.
+- Keep ordering logic centralized and tested.
